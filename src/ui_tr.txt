@@ -1,0 +1,132 @@
+NULL agent without a face">||NULL ajanı, yüzü yok">
+aria-label="A hooded ||aria-label="Kapüşonlu 
+aria-label="Ms. B.E., a shadowed figure in front of bright screens"||aria-label="Ms. B.E., parlak ekranların önünde gölgede bir figür"
+aria-label="You, seen from behind, in a long coat, holding the field tablet"||aria-label="Sen, arkadan; uzun paltolu, elinde saha tableti"
+aria-label="Tick, the leader of NULL, behind a mask of ${9-b} ticked boxes"||aria-label="NULL’un lideri Tick, ${9-b} tikli kutudan oluşan bir maskenin ardında"
+aria-label="A frightened Nexora employee, half hidden behind a desk"||aria-label="Masanın arkasına yarı saklanmış, korkmuş bir Nexora çalışanı"
+aria-label="Edgar Moss without his mask, an older man with an empty badge holder"||aria-label="Maskesiz Edgar Moss, yaşlıca bir adam"
+`Scan (${S.scan})`||`Tarama (${S.scan})`
+(empty)</i>||(boş)</i>
+LIVE, Keepers HQ||CANLI, Keepers karargâhı
+ag:['NULL agent'||ag:['NULL ajanı'
+s0:['Nexora employee'||s0:['Nexora çalışanı'
+s1:['Nexora employee'||s1:['Nexora çalışanı'
+s2:['Nexora employee'||s2:['Nexora çalışanı'
+me:['You',||me:['Sen',
+last='Continue'){let i||last='Devam'){let i
+Skip scene||Sahneyi geç
+?last:'Next'||?last:'İleri'
+lbl='Continue'){show||lbl='Devam'){show
+Keepers field unit||Keepers saha birimi
+`${loc}, question ${i+1} of ${Q.length}`||`${loc}, soru ${i+1} / ${Q.length}`
+Choose one answer. You will not see yet whether it is right.||Bir cevap seç. Doğru olup olmadığını henüz görmeyeceksin.
+'Correct',why,pg,then,'Continue'||'Doğru',why,pg,then,'Devam'
+fb(host,false,'Not this one',no,'',()=>{},'Try again')||fb(host,false,'Bu değil',no,'',()=>{},'Tekrar dene')
+Read the paper on the desk. Click the TMMi goal it belongs to.||Masadaki kâğıdı oku. Ait olduğu TMMi hedefine tıkla.
+<p>${i+1} of ${D.c.length}</p>||<p>${i+1} / ${D.c.length}</p>
+'It fits'||'Uydu'
+'Next scrap':'Done'||'Sonraki not':'Tamam'
+near?'Right area, other goal':'Other area',near?'Same process area. Which step do the lines describe?':'Do not trust the title. Read the lines. Your tablet explains each goal.','',()=>{},'Try again'||near?'Alan doğru, hedef başka':'Başka alan',near?'Süreç alanı aynı. Satırlar hangi adımı anlatıyor?':'Başlığa güvenme. Satırları oku. Tabletin her hedefi açıklıyor.','',()=>{},'Tekrar dene'
+`, question ${q+1} of ${D.q.length}`||`, soru ${q+1} / ${D.q.length}`
+1. Click one line in the document that answers this${Q.ok.length>1?'. More than one line is right; any of them counts':''}||1. Dokümanda bu soruyu yanıtlayan bir satıra tıkla${Q.ok.length>1?'. Birden fazla satır doğru; herhangi biri yeter':''}
+Nothing marked yet||Henüz bir şey işaretlenmedi
+2. Your verdict||2. Kararın
+3. Which rule in the handbook backs you?||3. El kitabındaki hangi kural seni destekliyor?
+Read all lines first. A plan is not a result. Touch a line that shows what came out of the check.||Önce bütün satırları oku. Plan, sonuç değildir. Kontrolden ne çıktığını gösteren bir satıra tıkla.
+Now the verdict. Does the line show the practice, show that it is missing, or leave it open?||Şimdi karar. Satır uygulamayı mı gösteriyor, eksik olduğunu mu, yoksa soruyu açık mı bırakıyor?
+Good. Never give a verdict without its rule. Which rule speaks about following the process?||Güzel. Kuralı olmadan asla karar verme. Sürece uymaktan hangi kural söz ediyor?
+'NULL is whispering',`${D.tx[0]} <strong>Do not fall for it.</strong> ${D.tx[1]}`,'',clr,'Look again'||'NULL fısıldıyor',`${D.tx[0]} <strong>Buna kanma.</strong> ${D.tx[1]}`,'',clr,'Tekrar bak'
+'Right line, other verdict','Read it once more. Does it show the practice, show that it is missing, or leave the question open?','',clr,'Look again'||'Satır doğru, karar başka','Bir kez daha oku. Uygulamayı mı gösteriyor, eksik olduğunu mu, yoksa soruyu açık mı bırakıyor?','',clr,'Tekrar bak'
+'That line does not answer it','Read the question again, then find the line that speaks about exactly that.','',clr,'Look again'||'Bu satır soruyu yanıtlamıyor','Soruyu yeniden oku, sonra tam ondan söz eden satırı bul.','',clr,'Tekrar bak'
+guide?'That is how we work':'Verdict stands'||guide?'Biz böyle çalışırız':'Karar sağlam'
+'Next question':'Done'||'Sonraki soru':'Tamam'
+'Other rule','Your verdict is right, but this rule speaks about something else. Compare the short texts.','',clr,'Choose again'||'Başka kural','Kararın doğru ama bu kural başka bir şeyden söz ediyor. Kısa metinleri karşılaştır.','',clr,'Tekrar seç'
+Stay out of the light||Işığa yakalanma
+Run to the next rack||Sonraki kabine koş
+Skip sneaking||Gizlenmeyi geç
+Move when the light is away from the gap in front of you.||Işık önündeki boşluktan uzaktayken ilerle.
+Too close to the light. One rack back.||Işığa çok yakındı. Bir kabin geri.
+`Good. ${4-beam.step} to go.`||`Güzel. ${4-beam.step} kaldı.`
+Close enough. Listen.||Yeterince yakınsın. Dinle.
+tab('Mission plan','Plan before you walk in'||tab('Görev planı','İçeri girmeden önce plan yap'
+Read the note on the desk. Click the row whose question it answers.||Masadaki notu oku. Hangi satırın sorusunu yanıtlıyorsa ona tıkla.
+TAMAR asks for a plan first, so you decide what to look at before you see the evidence.||TAMAR önce plan ister. Böylece neye bakacağına kanıtı görmeden karar verirsin.
+Note ${i+1} of 5||Not ${i+1} / 5
+Plan complete||Plan tamam
+'You have a plan','An informal assessment must have purpose, scope and method. Constraints and assessor competence are only demanded of formal ones. Write them down anyway.','TAMAR p. 10-11, 17',then,'Continue'||'Artık bir planın var','Gayriresmî değerlendirmede amaç, kapsam ve yöntem zorunludur. Kısıtlar ve değerlendirici yetkinliği sadece resmî olanlarda istenir. Sen yine de yaz.','TAMAR s. 10-11, 17',then,'Devam'
+'Other place','Read the small question in each row. Which one does the note answer?','',()=>{},'Try again'||'Başka yer','Her satırdaki küçük soruyu oku. Not hangisini yanıtlıyor?','',()=>{},'Tekrar dene'
+tab(c[1],'Your answer'||tab(c[1],'Cevabın'
+Tick makes a claim. Choose the answer that follows the TAMAR rule.||Tick bir iddia ortaya atıyor. TAMAR kuralına uyan cevabı seç.
+Open the TAMAR handbook||TAMAR el kitabını aç
+'A box breaks'||'Bir kutu kırıldı'
+'Next claim':'Finish him'||'Sonraki iddia':'Son darbe'
+'He ticks another box','That is what he wants. Open your tablet, TAMAR, and find the rule that beats this claim.','',()=>{},'Answer again'||'Bir kutu daha tikliyor','İstediği de bu. Tabletini aç, TAMAR bölümünden bu iddiayı çürüten kuralı bul.','',()=>{},'Tekrar cevapla'
+tab('Keepers HQ, control room','Three doors are still open'||tab('Keepers karargâhı, kontrol odası','Üç kapı hâlâ açık'
+Tick is caught, the gaps are not. Choose the three actions that close them. You know the findings.||Tick yakalandı ama açıklar duruyor. Onları kapatacak üç aksiyonu seç. Bulguları biliyorsun.
+`Door ${n} closed`||`${n}. kapı kapandı`
+'. Choosing by risk and benefit: 3.1 P4.3, TMMi p. 79'||'. Risk ve faydaya göre seçmek: 3.1 P4.3, TMMi s. 79'
+'All doors closed':'Next door'||'Bütün kapılar kapandı':'Sonraki kapı'
+'The door stays open',r[2],'',()=>{},'Choose another'||'Kapı açık kalıyor',r[2],'',()=>{},'Başkasını seç'
+TMMi describes what a good test process looks like. Level 3 has five process areas. Each has goals, each goal has practices.||TMMi iyi bir test sürecinin neye benzediğini anlatır. Level 3’te beş süreç alanı (process area) vardır. Her alanın hedefleri (goal), her hedefin uygulamaları (practice) vardır.
+TAMAR says how an assessment must be done.||TAMAR bir değerlendirmenin nasıl yapılması gerektiğini söyler.
+<h3>Findings</h3>||<h3>Bulgular</h3>
+Nothing proven yet.||Henüz kanıtlanmış bir şey yok.
+Clues about NULL||NULL hakkında ipuçları
+No clues yet.||Henüz ipucu yok.
+NULL breaks nothing. It whispers, and people skip a step.||NULL hiçbir şeyi kırmaz. Fısıldar, insanlar da bir adımı atlar.
+No whispers recorded yet.||Henüz kaydedilmiş fısıltı yok.
+<h2>Field tablet</h2>||<h2>Saha tableti</h2>
+id="cls">Close<||id="cls">Kapat<
+['tmmi','TMMi handbook'],['tamar','TAMAR handbook'],['case','Case notes'],['null','NULL whispers']||['tmmi','TMMi el kitabı'],['tamar','TAMAR el kitabı'],['case','Vaka notları'],['null','NULL fısıltıları']
+Short notes in our own words. The official texts are the TMMi Framework v2.0 and TAMAR R1.3.||Kendi cümlelerimizle kısa notlar. Resmî metinler: TMMi Framework v2.0 ve TAMAR R1.3. Resmî adlar İngilizce bırakıldı.
+'What is TMMi?'||'TMMi nedir?'
+TMMi is a model of what good testing looks like in an organization. It has five levels. Nexora is checked against parts of Level 3.||TMMi, bir kurumda iyi testin neye benzediğini anlatan bir modeldir. Beş seviyesi vardır. Nexora, Level 3’ün bazı bölümlerine göre inceleniyor.
+Why it exists: testing can take 30 to 40% of a project\'s cost, but general process models such as CMMI said little about it. So testers built their own model. An earlier one, TMM, was a main source. (TMMi p. 10-11)||Neden var: test, proje maliyetinin %30-40’ını bulabilir ama CMMI gibi genel süreç modelleri ona az yer veriyordu. Testçiler de kendi modellerini kurdu. Daha eski bir model olan TMM ana kaynaklardan biriydi. (TMMi s. 10-11)
+'From level to proof'||'Seviyeden kanıta'
+You always walk the same way down. Goals must be met. Practices are the usual way to meet them; a good alternative also counts.||Aşağıya hep aynı yoldan inersin. Hedeflere ulaşmak zorunludur. Uygulamalar bunun olağan yoludur; iyi bir alternatif de sayılır.
+<b>Process area</b>||<b>Süreç alanı (Process area)</b>
+<b>Goal</b>||<b>Hedef (Goal)</b>
+<b>Practice</b>||<b>Uygulama (Practice)</b>
+<b>Evidence</b>What you find in the files||<b>Kanıt (Evidence)</b>Dosyalarda bulduğun şey
+'Where you will look'||'Nereye bakacaksın?'
+'And TAMAR?'||'Peki TAMAR?'
+TMMi says what to look for. TAMAR says how to judge it fairly. Three verdicts are enough for tonight:||TMMi neye bakacağını söyler. TAMAR nasıl adil karar vereceğini söyler. Bu gece için üç karar yeter:
+An empty field is where NULL likes to live. Both books stay open on your tablet.||NULL boş alanlarda yaşamayı sever. İki kitap da tabletinde açık duruyor.
+`Briefing, page ${i+1} of 4`||`Brifing, sayfa ${i+1} / 4`
+'Next page':'Try it with Ms. B.E.'||'Sonraki sayfa':'Ms. B.E. ile dene'
+nm=['','Link evidence to TMMi','Judge the evidence','Apply the TAMAR rules']||nm=['','Kanıtı TMMi ile eşleştirme','Kanıtı yargılama','TAMAR kurallarını uygulama']
+${m} min`;||${m} min; lang tr`;
+tab('Keepers HQ, 06:12','Welcome to the Keepers, agent'||tab('Keepers karargâhı, 06:12','Keepers’a hoş geldin ajan'
+Your test, before and after||Testin: önce ve sonra
+<span>Before</span>||<span>Önce</span>
+<span>After</span>||<span>Sonra</span>
+`${nm[k]}: ${oc(k)[0]} to ${oc(k)[1]} of ${N[k]}`||`${nm[k]}: ${N[k]} üzerinden ${oc(k)[0]} → ${oc(k)[1]}`
+<h3>In the field</h3>||<h3>Sahada</h3>
+${S.f} of ${S.n} decisions right on the first try.<br>${m} minutes.||${S.n} kararın ${S.f} tanesi ilk denemede doğru.<br>${m} dakika.
+This measures you. It says nothing about Nexora's maturity.||Bu seni ölçer. Nexora’nın olgunluğu hakkında bir şey söylemez.
+Nexora, informal assessment</h2><p>No TMMi rating. Strengths, weaknesses and open questions only.||Nexora, gayriresmî değerlendirme</h2><p>TMMi derecesi yok. Sadece güçlü yönler, zayıf yönler ve açık sorular.
+<h3>Strengths</h3>||<h3>Güçlü yönler</h3>
+Not enough evidence yet||Henüz yeterli kanıt yok
+<h3>Weaknesses</h3>||<h3>Zayıf yönler</h3>
+<h3>Roadmap</h3>||<h3>Yol haritası</h3>
+Result line for your instructor||Hocan için sonuç satırı
+>Copy result<||>Sonucu kopyala<
+>Play again<||>Yeniden oyna<
+Nexora, the Keepers and NULL are fiction, and TMMi has no hidden unit. It is a real model, published by the TMMi Foundation together with TAMAR.||Nexora, Keepers ve NULL kurgudur; TMMi’nin gizli bir birimi yoktur. TMMi gerçek bir modeldir; TAMAR ile birlikte TMMi Foundation tarafından yayımlanır.
+='Copied'||='Kopyalandı'
+'Selected, copy it by hand'||'Seçildi, elle kopyala'
+`${S.scan} scans packed`,`You know ${n} of ${PRE.length} things already. A scan removes wrong choices when you are stuck. We will ask again when you come back.`||`Çantanda ${S.scan} tarama var`,`${PRE.length} şeyin ${n} tanesini şimdiden biliyorsun. Takıldığında tarama yanlış seçenekleri eler. Döndüğünde yeniden soracağız.`
+muted?'Sound off':'Sound on'||muted?'Ses kapalı':'Ses açık'
+<h2>Paused</h2><p>${CHAP[S.ch][0]}. Your progress is saved in this browser.||<h2>Duraklatıldı</h2><p>${CHAP[S.ch][0]}. İlerlemen bu tarayıcıda kayıtlı.
+>Resume<||>Devam et<
+>${muted?'Turn sound on':'Turn sound off'}<||>${muted?'Sesi aç':'Sesi kapat'}<
+=muted?'Turn sound on':'Turn sound off'||=muted?'Sesi aç':'Sesi kapat'
+>Restart this chapter<||>Bu bölümü baştan al<
+>Main menu<||>Ana menü<
+>Reset the whole game<||>Bütün oyunu sıfırla<
+'Delete all progress? Click again'||'Tüm ilerleme silinsin mi? Tekrar tıkla'
+`Continue: ${CHAP||`Devam: ${CHAP
+='New game'||='Yeni oyun'
+'Start over? Click again'||'Baştan mı? Tekrar tıkla'
+<h3>Debrief answers</h3>||<h3>Son testin cevapları</h3>
+${S.post[i]?'Right':'Look again'}||${S.post[i]?'Doğru':'Tekrar bak'}
