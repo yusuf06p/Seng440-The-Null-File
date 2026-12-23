@@ -94,6 +94,8 @@ The finished game is one file, `index.html`. It is built from the files in `src`
 .
 ├── index.html          the finished game
 ├── build.py            joins the files in src into index.html
+├── build_demo.py       makes demo-local.html from index.html
+├── demo-local.html     short version for presentations
 ├── src
 │   ├── data.js         handbook notes, tests, evidence, answers
 │   ├── game.js         story, tasks, menus, report
@@ -112,6 +114,8 @@ The finished game is one file, `index.html`. It is built from the files in `src`
 4. Open the new `index.html`.
 
 The build stops if a sentence has no Turkish version, so the two languages stay the same.
+
+`demo-local.html` is a short version for presentations: every task type keeps two items, and a bar in the corner (Alt+1 to Alt+7, Alt+H hides it) jumps to each part. Run `python build_demo.py` after `python build.py` to make it again.
 
 ### How it is made
 
