@@ -490,5 +490,14 @@
 "The world knows TMMi as a model in a book. That is the half we show.": "Dünya TMMi’yi kitaptaki bir model olarak bilir. Gösterdiğimiz yarısı o.",
 "Where testing is done well, the lights stay on. We make sure it stays that way.": "Testin iyi yapıldığı yerde ışıklar sönmez. Biz de sönmemesini sağlarız.",
 "They ticked it without doing the work. Then the five levels came, and my own unit put my page in a drawer.": "İşi yapmadan tiklediler. Sonra beş seviye geldi ve kendi birimim sayfamı bir çekmeceye koydu.",
-"The other half has no page number. TMMi has a hidden unit, with one duty: protect the quality of the software the world runs on. That unit is us. The Keepers.": "Diğer yarısının sayfa numarası yok. TMMi’nin gizli bir birimi var ve tek görevi dünyayı ayakta tutan yazılımların kalitesini korumak. O birim biziz. Keepers."
+"The other half has no page number. TMMi has a hidden unit, with one duty: protect the quality of the software the world runs on. That unit is us. The Keepers.": "Diğer yarısının sayfa numarası yok. TMMi’nin gizli bir birimi var ve tek görevi dünyayı ayakta tutan yazılımların kalitesini korumak. O birim biziz. Keepers.",
+"The text is about shared tasks, reporting line and independence. These belong to the definition of the test organization.": "Metin ortak görevler, raporlama hattı ve bağımsızlıktan söz ediyor. Bunlar test organizasyonunun tanımına aittir.",
+"Testing starts too late in the lifecycle. Early involvement belongs to the integrated lifecycle model.": "Test yaşam döngüsünde çok geç başlıyor. Erken katılım, bütünleşik yaşam döngüsü modeline aittir.",
+"Naming risks and scoring them is the risk assessment. No test exists yet.": "Riskleri adlandırıp puanlamak risk değerlendirmesidir. Henüz hiçbir test yok.",
+"Signatures show who was there, and the survey shows that they liked it. Neither shows better skills.": "İmzalar kimin orada olduğunu, anket de beğenildiğini gösterir. İkisi de daha iyi beceri göstermez.",
+"Risks and consequences are named. Likelihood, impact and priority belong to the analysis, and they are missing.": "Riskler ve sonuçları adlandırılmış. Olasılık, etki ve öncelik analize aittir ve bunlar eksik.",
+"Requirements are part of the test basis, and testers must read them. No tester did.": "Gereksinimler test tabanının parçasıdır ve testçiler onları okumalıdır. Hiçbir testçi okumamış.",
+"Only a formal assessment with an accredited Lead Assessor can give a rating.": "Sadece akredite bir Lead Assessor yönetimindeki resmî değerlendirme derece verebilir.",
+"A process area takes the lowest rating of its goals. Ratings are never averaged.": "Bir süreç alanı, hedeflerinin en düşük derecesini alır. Derecelerin ortalaması alınmaz.",
+"The release makes the security risks the biggest risk and the clearest benefit right now.": "Yaklaşan sürüm, güvenlik risklerini şu an en büyük risk ve en açık fayda hâline getiriyor."
 }

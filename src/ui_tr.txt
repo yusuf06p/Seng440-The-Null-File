@@ -19,7 +19,7 @@ Skip scene||Sahneyi geç
 lbl='Continue'){show||lbl='Devam'){show
 Keepers field unit||Keepers saha birimi
 `${loc}, question ${i+1} of ${Q.length}`||`${loc}, soru ${i+1} / ${Q.length}`
-Choose one answer. You will not see yet whether it is right.||Bir cevap seç. Doğru olup olmadığını henüz görmeyeceksin.
+Choose one answer. You see right away whether it is right, and why. Only your first answer counts.||Bir cevap seç. Doğru olup olmadığını ve nedenini hemen göreceksin. Sadece ilk cevabın sayılır.
 'Correct',why,pg,then,'Continue'||'Doğru',why,pg,then,'Devam'
 fb(host,false,'Not this one',no,'',()=>{},'Try again')||fb(host,false,'Bu değil',no,'',()=>{},'Tekrar dene')
 Read the paper on the desk. Click the TMMi goal it belongs to.||Masadaki kâğıdı oku. Ait olduğu TMMi hedefine tıkla.
@@ -130,3 +130,6 @@ muted?'Sound off':'Sound on'||muted?'Ses kapalı':'Ses açık'
 'Start over? Click again'||'Baştan mı? Tekrar tıkla'
 <h3>Debrief answers</h3>||<h3>Son testin cevapları</h3>
 ${S.post[i]?'Right':'Look again'}||${S.post[i]?'Doğru':'Tekrar bak'}
+ok?'Correct':'Not this one'||ok?'Doğru':'Bu değil'
+<span class="ra">Right answer: ||<span class="ra">Doğru cevap: 
+last?'Finish the test':'Next question'||last?'Testi bitir':'Sonraki soru'

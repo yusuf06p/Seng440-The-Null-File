@@ -60,7 +60,7 @@ You also write an assessment plan, choose the scope and close three gaps at the 
 
 ### Before and after
 
-Nine questions open the game and nine others close it. The final report compares both, shows each skill and explains every answer of the last test.
+Nine questions open the game and nine others close it. After each answer the right choice turns green, a wrong one red, and the reason and page appear; only the first answer counts. The final report compares both tests per skill.
 
 ## Controls
 
